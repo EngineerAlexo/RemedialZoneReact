@@ -1,0 +1,172 @@
+export const GITHUB_RELEASE_BASE_URL =
+  'https://github.com/EngineerAlexo/Remedial-Course-Materials/releases/download/v1.0';
+
+export function getRemoteAssetUrl(fileName: string): string {
+  return `${GITHUB_RELEASE_BASE_URL}/${encodeURIComponent(fileName.trim())}`;
+}
+
+export const RAW_HTML_FILES: ReadonlySet<string> = new Set([
+  'BiologyChapter1.html',
+  'BiologyChapter2.html',
+  'BiologyChapter3.html',
+  'BiologyChapter4.html',
+  'BiologyChapter5.html',
+  'BiologyChapter6.html',
+  'BiologyChapter7.html',
+  'BiologyChapter8.html',
+  'BiologyChapter9.html',
+  'BiologyChapter10.html',
+  'BiologyExam2015.html',
+  'BiologyExam2017.html',
+  'BiologyQuizChapter1.html',
+  'BiologyQuizChapter2.html',
+  'BiologyQuizChapter3.html',
+  'BiologyQuizChapter4.html',
+  'BiologyQuizChapter5.html',
+  'BiologyQuizChapter6.html',
+  'BiologyQuizChapter7.html',
+  'BiologyQuizChapter8.html',
+  'BiologyQuizChapter9.html',
+  'BiologyQuizChapter10.html',
+  'ChemistryChapter1.html',
+  'ChemistryChapter2.html',
+  'ChemistryChapter3.html',
+  'ChemistryChapter4.html',
+  'ChemistryChapter5.html',
+  'ChemistryChapter6.html',
+  'ChemistryChapter7.html',
+  'ChemistryChapter8.html',
+  'ChemistryQuizChapter1.html',
+  'ChemistryQuizChapter2.html',
+  'ChemistryQuizChapter3.html',
+  'ChemistryQuizChapter4.html',
+  'ChemistryQuizChapter5.html',
+  'ChemistryQuizChapter6.html',
+  'ChemistryQuizChapter7.html',
+  'ChemistryQuizChapter8.html',
+  'EnglishChapter1.html',
+  'EnglishChapter2.html',
+  'EnglishChapter3.html',
+  'EnglishChapter4.html',
+  'EnglishChapter5.html',
+  'EnglishChapter6.html',
+  'EnglishQuizChapter1.html',
+  'EnglishQuizChapter2.html',
+  'EnglishQuizChapter3.html',
+  'EnglishQuizChapter4.html',
+  'EnglishQuizChapter5.html',
+  'EnglishQuizChapter6.html',
+  'GeographyChapter1.html',
+  'GeographyChapter2.html',
+  'GeographyChapter3.html',
+  'GeographyChapter4.html',
+  'GeographyChapter5.html',
+  'GeographyFinal.html',
+  'GeographyMid.html',
+  'GeographyQuizChapter1.html',
+  'GeographyQuizChapter2.html',
+  'GeographyQuizChapter3.html',
+  'GeographyQuizChapter4.html',
+  'GeographyQuizChapter5.html',
+  'GeographyQuizChapter6.html',
+  'GeographyQuizChapter7.html',
+  'GeographyQuizChapter8.html',
+  'HistoryChapter1.html',
+  'HistoryChapter2.html',
+  'HistoryChapter3.html',
+  'HistoryChapter4.html',
+  'HistoryChapter5.html',
+  'HistoryChapter6.html',
+  'HistoryChapter7.html',
+  'HistoryChapter8.html',
+  'HistoryChapter9.html',
+  'HistoryQuizChapter1.html',
+  'HistoryQuizChapter2.html',
+  'HistoryQuizChapter3.html',
+  'HistoryQuizChapter4.html',
+  'HistoryQuizChapter5.html',
+  'HistoryQuizChapter6.html',
+  'HistoryQuizChapter7.html',
+  'HistoryQuizChapter8.html',
+  'HistoryQuizChapter9.html',
+  'MathematicsChapter1.html',
+  'MathematicsChapter2.html',
+  'MathematicsChapter3.html',
+  'MathematicsChapter4.html',
+  'MathematicsChapter5.html',
+  'MathematicsChapter6.html',
+  'MathematicsChapter7.html',
+  'MathematicsChapter8.html',
+  'MathematicsChapter9.html',
+  'MathematicsChapter10.html',
+  'MathematicsChapter11.html',
+  'MathematicsForNaturalScienceFinal.html',
+  'MathematicsForNaturalScienceMid.html',
+  'MathematicsForSocialScienceFinal.html',
+  'MathematicsForSocialScienceMid.html',
+  'MathematicsQuizChapter1.html',
+  'MathematicsQuizChapter2.html',
+  'MathematicsQuizChapter3.html',
+  'MathematicsQuizChapter4.html',
+  'MathematicsQuizChapter5.html',
+  'MathematicsQuizChapter6.html',
+  'MathematicsQuizChapter7.html',
+  'MathematicsQuizChapter8.html',
+  'MathematicsQuizChapter9.html',
+  'MathematicsQuizChapter10.html',
+  'MathematicsQuizChapter11.html',
+  'PhysicsChapter1.html',
+  'PhysicsChapter2.html',
+  'PhysicsChapter3.html',
+  'PhysicsChapter4.html',
+  'PhysicsChapter5.html',
+  'PhysicsChapter6.html',
+  'PhysicsChapter7.html',
+  'PhysicsChapter8.html',
+  'PhysicsChapter9.html',
+  'PhysicsChapter10.html',
+  'PhysicsChapter11.html',
+  'PhysicsChapter12.html',
+  'PhysicsChapter13.html',
+  'PhysicsChapter14.html',
+  'PhysicsChapter15.html',
+  'PhysicsQuizChapter1.html',
+  'PhysicsQuizChapter2.html',
+  'PhysicsQuizChapter3.html',
+  'PhysicsQuizChapter4.html',
+  'PhysicsQuizChapter5.html',
+  'PhysicsQuizChapter6.html',
+  'PhysicsQuizChapter7.html',
+  'PhysicsQuizChapter8.html',
+  'PhysicsQuizChapter9.html',
+  'PhysicsQuizChapter10.html',
+  'PhysicsQuizChapter11.html',
+  'PhysicsQuizChapter12.html',
+  'PhysicsQuizChapter13.html',
+  'PhysicsQuizChapter14.html',
+  'PhysicsQuizChapter15.html',
+]);
+
+export function getHtmlAssetCandidates(requested: string): string[] {
+  const name = requested.trim();
+  if (name.length === 0) return [];
+
+  const list = [name];
+  const lower = name.toLowerCase();
+  if (lower.endsWith('midexam.html')) {
+    list.push(`${name.slice(0, name.length - 'midexam.html'.length)}Mid.html`);
+  }
+  if (lower.endsWith('finalexam.html')) {
+    list.push(`${name.slice(0, name.length - 'finalexam.html'.length)}Final.html`);
+  }
+  return list;
+}
+
+export function resolveAvailableHtmlFile(requested: string): string | null {
+  for (const candidate of getHtmlAssetCandidates(requested)) {
+    if (RAW_HTML_FILES.has(candidate)) {
+      return candidate;
+    }
+  }
+  return null;
+}

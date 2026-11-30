@@ -1,0 +1,20 @@
+const { defineConfig } = require('eslint/config');
+const expoConfig = require('eslint-config-expo/flat');
+const prettierRecommended = require('eslint-plugin-prettier/recommended');
+
+module.exports = defineConfig([
+  expoConfig,
+  prettierRecommended,
+  {
+    ignores: [
+      'dist/**',
+      'android/**',
+      '.expo/**',
+      'expo-env.d.ts',
+      'node_modules/**',
+      'plugins/**',
+      'public/**',
+      'scripts/**',
+    ],
+  },
+]);

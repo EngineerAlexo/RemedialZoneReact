@@ -1,0 +1,7 @@
+node_modules/
+dist/
+android/
+.expo/
+public/
+package-lock.json
+

@@ -1,0 +1,5 @@
+# Copy to android/key.properties (never commit android/key.properties or *.jks)
+storeFile=D:/Private/keys/remedialzone-release.jks
+storePassword=CHANGE_ME
+keyAlias=androiddebugkey
+keyPassword=CHANGE_ME
